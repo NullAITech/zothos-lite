@@ -134,7 +134,7 @@
           if (ramEl) ramEl.textContent = liveHostRamText;
         }
       } catch (_err) {
-        // Static web mode (e.g. zothos-lite.nullai.tech)
+        // Static web mode (e.g. zoth.tech/lite)
       }
     }
 
@@ -847,7 +847,7 @@
       const startTime = Date.now();
       consoleOutput.textContent = `[ZOTH-LITE AGENT ROUTER] Provider: ${AI_PROVIDERS[activeProvider].name} · Model: ${activeModel}\n[ENDPOINT] ${endpoint}\n`;
 
-      // Prevent HTTPS -> HTTP loopback Mixed-Content browser errors when hosted on https://zothos-lite.nullai.tech
+      // Prevent HTTPS -> HTTP loopback Mixed-Content browser errors when hosted on https://zoth.tech/lite
       const isHttpsToHttpLocal =
         location.protocol === 'https:' && /^http:\/\/(127\.0\.0\.1|localhost|192\.168\.|10\.)/i.test(endpoint);
       const isCliProvider = String(endpoint).startsWith('cli:') || AI_PROVIDERS[activeProvider]?.authMode === 'cli';
@@ -864,7 +864,7 @@
           } else {
             if (apiKey) headers['Authorization'] = `Bearer ${apiKey}`;
             if (activeProvider === 'openrouter') {
-              headers['HTTP-Referer'] = 'https://zothos-lite.nullai.tech';
+              headers['HTTP-Referer'] = 'https://zoth.tech/lite';
               headers['X-Title'] = 'ZothOS-Lite v1.3';
             }
             body = {

@@ -6,7 +6,7 @@ ISO_NAME="${1:-zothos-lite-1.3.0-monotone-amd64.iso}"
 REPO_URL="https://github.com/1nc0gn30/zothos-lite.git"
 
 echo "ZothOS-Lite v1.3.0 — Amnesic Monotone Linux OS (Debian 13 Live · RAM-Only)"
-echo "Portal: https://zothos-lite.nullai.tech"
+echo "Portal: https://zoth.tech/lite"
 echo "Source: ${REPO_URL}"
 echo ""
 
